@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>Mobile & full-stack dev shipping Flutter/React Native apps. Building RunnerDeck, a dashboard for self-hosted GitHub Actions runners. Bengaluru.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
@@ -47,7 +47,5 @@
 <div align="center">
   <!---->
 </div>
-
-<p align="center"><sub>Aniketh T S</sub></p>
 
 <p align="center"><sub>Aniketh T S 
